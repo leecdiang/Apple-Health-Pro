@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a reproducible problem.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use synthetic records only. Never upload an Apple Health export, real health data, device identifiers or unredacted screenshots.
+        请只用合成数据复现。不要上传真实健康记录、导出文件或未脱敏截图。
+        For security issues, [report privately](https://github.com/leecdiang/Apple-Health-Pro/security/advisories/new).
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: App or CLI version, OS and input format
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Reproduce the behavior with the built-in demo or a minimal synthetic record.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true

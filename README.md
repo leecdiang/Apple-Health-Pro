@@ -131,7 +131,7 @@ ActivitySummary 等未处理的顶层元素会计数提示；ECG/路线附件、
 
 ## 开发与验证
 
-推荐 Python 3.11 或 3.12。代码兼容 Python 3.9；本地审核构建使用 Python 3.9.6。
+推荐使用 Python 3.11 或 3.12。运行开发测试需要 Python 3.10 及以上版本。纯标准库 CLI 仍支持 Python 3.9。
 
 ```bash
 python -m pip install -r requirements-dev.txt
